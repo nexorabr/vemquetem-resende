@@ -1,0 +1,114 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Bistrô Vem que Tem | Comida de casa em Resende</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--bg:#1b1410;--bg2:#251b15;--am:#f6a21e;--cr:#fbf0dc;--tx:#f4e8d2;--mut:#cdbb9c}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+body{background:var(--bg);color:var(--tx);font:400 17px/1.55 'Public Sans',sans-serif;padding-bottom:0}
+h1,h2,h3{font-family:'Archivo Black',sans-serif;font-weight:400;line-height:1.02;text-transform:uppercase}
+.w{padding:72px 22px}
+.lbl{color:var(--am);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin-bottom:14px;display:block}
+.bt{display:inline-block;background:var(--am);color:#1b1410;font-weight:700;padding:16px 26px;text-decoration:none;border-radius:4px;font-size:16px}
+.bt.o{background:transparent;color:var(--cr);border:2px solid var(--cr)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:12px 22px;border-bottom:1px solid #3a2b20}
+nav b{font-family:'Archivo Black';text-transform:uppercase;font-size:15px;color:var(--am)}
+nav .bt{padding:9px 16px;font-size:14px}
+.hero{position:relative}
+.hero .pic img{width:100%;aspect-ratio:4/4.4;object-fit:cover}
+.hero .tx{padding:34px 22px 56px}
+h1{font-size:clamp(44px,13vw,86px);color:var(--cr);margin-bottom:18px}
+h1 em{font-style:normal;color:var(--am)}
+.hero p{color:var(--mut);margin-bottom:26px;max-width:36ch}
+.hero .bs{display:flex;gap:12px;flex-wrap:wrap}
+.nota{background:var(--am);color:#1b1410;padding:26px 22px;display:flex;gap:18px;align-items:center}
+.nota strong{font-family:'Archivo Black';font-size:60px;line-height:1}
+.nota span{font-weight:700;line-height:1.3}
+h2{font-size:clamp(34px,10vw,64px);color:var(--cr);margin-bottom:34px}
+.it{margin-bottom:46px}
+.it .pic img{width:100%;aspect-ratio:4/4.6;object-fit:cover}
+.it .tx{padding-top:20px}
+.n{font-family:'Archivo Black';color:var(--am);font-size:15px}
+.it h3{font-size:30px;color:var(--cr);margin:6px 0 10px}
+.it p{color:var(--mut);margin-bottom:18px}
+.frase{background:var(--am);color:#1b1410;padding:80px 22px}
+.frase p{font-family:'Archivo Black';text-transform:uppercase;font-size:clamp(30px,9vw,52px);line-height:1.05}
+.oc{display:grid;gap:0}
+.oc div{border-top:1px solid #3a2b20;padding:26px 0}
+.oc h3{font-size:24px;color:var(--am);margin-bottom:8px}
+.oc p{color:var(--mut)}
+.loja{background:var(--bg2)}
+.loja img{width:100%;aspect-ratio:4/4.6;object-fit:cover;margin-bottom:26px}
+.loja p{color:var(--mut);margin-bottom:12px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.g img{width:100%;aspect-ratio:1;object-fit:cover}
+.dp{background:var(--cr);color:#1b1410}
+.dp h2{color:#1b1410}.dp .lbl{color:#a85d00}
+figure{border-top:2px solid #1b1410;padding:24px 0 28px}
+.st{color:#c46a00;letter-spacing:.12em;margin-bottom:10px}
+blockquote{font-size:19px;line-height:1.5;margin-bottom:12px}
+figcaption{font-weight:700;font-size:14px;color:#5a4636}
+form{background:var(--bg2);border:1px solid #3a2b20;padding:24px 20px}
+fieldset{border:0;padding:0;margin-bottom:18px}legend{font-weight:700;margin-bottom:12px}
+fieldset label{display:block;border:1px solid #4a382a;padding:14px 16px;margin-bottom:8px;border-radius:4px}
+fieldset label input{margin-right:10px;accent-color:var(--am)}
+label:has(input[type=checkbox]:checked){background:var(--am);color:#1b1410;border-color:var(--am);font-weight:700}
+label:has(:focus-visible){outline:3px solid var(--cr);outline-offset:2px}
+form>label{display:block;font-weight:700;margin-bottom:8px}
+input[type=text]{width:100%;padding:14px;border-radius:4px;border:1px solid #4a382a;background:var(--bg);color:var(--tx);font:inherit;margin-bottom:16px}
+[data-msg]{color:var(--mut);font-size:15px;margin-bottom:18px;padding:14px;border-left:3px solid var(--am)}
+details{border-top:1px solid #3a2b20;padding:20px 0}
+summary{font-weight:700;font-size:18px;cursor:pointer;color:var(--cr)}
+details p{color:var(--mut);margin-top:10px}
+.hr{background:var(--am);color:#1b1410}
+.hr h2{color:#1b1410}.hr .lbl{color:#1b1410}
+.hr ul{list-style:none;padding:0;margin-bottom:26px}
+.hr li{display:flex;justify-content:space-between;border-top:1px solid #1b141055;padding:12px 0;font-weight:500}
+.hr li b{font-weight:700}
+.hr .bt{background:#1b1410;color:var(--am)}
+footer{padding:28px 22px 40px;color:var(--mut);font-size:14px}
+#fx{position:fixed;left:16px;right:16px;bottom:14px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .3s}
+#fx.on{transform:none}
+#fx .bt{display:block;box-shadow:0 6px 20px #0008}
+@media(min-width:860px){.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.hero .pic{order:2}.hero .pic img{height:100%;aspect-ratio:auto;min-height:620px}.hero .tx{align-self:center;padding:60px}.vit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.w{padding:90px 8vw}#fx{display:none}.oc{grid-template-columns:repeat(3,1fr);gap:30px}.oc div{padding-right:10px}}
+</style></head><body>
+<nav><b>Vem que Tem</b><a data-btn data-botao-topo class="bt" href="https://wa.me/5524974057341?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></nav>
+<header class="hero"><div class="pic"><img src="img/hero.jpg" alt="Farofa, couve e feijoada com laranja" fetchpriority="high"></div>
+<div class="tx"><span class="lbl" data-abre="0">Bistrô em Resende</span><h1 data-abre="1">Comida de casa que <em>tem</em> de tudo</h1><p data-abre="2">Prato feito, peixe empanado, caldos e porções. Almoço todo dia no Mirante de Serra.</p>
+<div class="bs" data-cta-topo data-abre="3"><a data-btn class="bt" href="https://wa.me/5524974057341?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20ver%20o%20que%20tem%20hoje." target="_blank" rel="noopener">Ver o que tem hoje</a><a data-btn class="bt o" href="#cardapio">Ver os pratos</a></div></div></header>
+<div class="nota"><strong>4,6</strong><span>nota no Google<br>55 avaliações de quem já almoçou aqui</span></div>
+<section class="w" id="cardapio"><span class="lbl">Os pratos</span><h2>O que sai da cozinha</h2><div class="vit"><article class="it" data-entra="foto"><div class="pic"><img src="img/v-pf.jpg" alt="Prato feito de todo dia" loading="lazy"></div><div class="tx"><span class="n">01</span><h3>Prato feito de todo dia</h3><p>Arroz, feijão, salada e o empanado do dia no mesmo prato. Para quem quer almoçar bem sem complicar.</p><a data-btn class="bt" href="https://wa.me/5524974057341?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Prato%20feito.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/v-peixe.jpg" alt="Peixe empanado" loading="lazy"></div><div class="tx"><span class="n">02</span><h3>Peixe empanado</h3><p>Crocante por fora, servido com arroz e legumes. Para o almoço que pede um pouco mais de capricho.</p><a data-btn class="bt" href="https://wa.me/5524974057341?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Peixe%20empanado.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/v-farofa.jpg" alt="Farofa, couve e feijoada" loading="lazy"></div><div class="tx"><span class="n">03</span><h3>Farofa, couve e feijoada</h3><p>Farofa dourada, couve refogada e a rodela de laranja que corta a gordura. Para o domingo.</p><a data-btn class="bt" href="https://wa.me/5524974057341?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Farofa%20e%20couve.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/v-caldo.jpg" alt="Caldos com pão" loading="lazy"></div><div class="tx"><span class="n">04</span><h3>Caldos com pão</h3><p>Dois caldos quentinhos com cebolinha, acompanhados de cesta de pão. Para o dia que pede colo.</p><a data-btn class="bt" href="https://wa.me/5524974057341?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Caldo.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/v-batata.jpg" alt="Batata frita com calabresa" loading="lazy"></div><div class="tx"><span class="n">05</span><h3>Batata frita com calabresa</h3><p>Porção cheia, com vinagrete e cebola na chapa. Para dividir na mesa.</p><a data-btn class="bt" href="https://wa.me/5524974057341?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Batata%20com%20calabresa.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+</div></section>
+<section class="frase"><p data-palavras>Se bateu a fome na hora do almoço, tem prato quente esperando por você.</p></section>
+<section class="w"><span class="lbl">Para quando</span><h2>Para quem vem</h2><div class="oc">
+<div><h3>No almoço do dia a dia</h3><p>Prato completo, atendimento rápido e comida com sabor de casa, como contam os clientes.</p></div>
+<div><h3>No domingo</h3><p>No domingo a casa abre das 12h às 17h: dá tempo de almoçar com calma e chamar a família.</p></div>
+<div><h3>Na mesa de amigos</h3><p>Uma porção de batata com calabresa e uma cerveja gelada no meio da mesa.</p></div></div></section>
+<section class="w loja"><span class="lbl">A casa</span><h2>Procure o letreiro amarelo</h2><img src="img/loja.jpg" alt="Letreiro do Bistrô Vem que Tem" loading="lazy"><p>Estamos na R. dos Irmãos, 40, no Mirante de Serra, em Resende (RJ).</p><p>Antes de sair de casa, chame no WhatsApp e pergunte os pratos do dia.</p></section>
+<section class="w"><span class="lbl">Na mesa</span><h2>Dá água na boca</h2><div class="gal"><div class="g"><img src="img/g1.jpg" alt="Prato do Bistrô Vem que Tem" loading="lazy"></div><div class="g"><img src="img/g2.jpg" alt="Prato do Bistrô Vem que Tem" loading="lazy"></div><div class="g"><img src="img/g3.jpg" alt="Prato do Bistrô Vem que Tem" loading="lazy"></div><div class="g"><img src="img/g4.jpg" alt="Prato do Bistrô Vem que Tem" loading="lazy"></div><div class="g"><img src="img/g5.jpg" alt="Prato do Bistrô Vem que Tem" loading="lazy"></div><div class="g"><img src="img/g6.jpg" alt="Prato do Bistrô Vem que Tem" loading="lazy"></div></div></section>
+<section class="w dp"><span class="lbl">Quem já veio</span><h2>Quem deu 5 estrelas</h2><figure data-entra="sobe"><div class="st">★★★★★</div><blockquote>Comida sensacional… atendimento excelente e rápido … comida sabor de casa muitos gostosa 🫶🏼</blockquote><figcaption>Bruna F., no Google</figcaption></figure><figure data-entra="sobe"><div class="st">★★★★★</div><blockquote>Melhor restaurante do Acesso Oeste!  Comida ótima com bastante variedade e atendimento excelente!</blockquote><figcaption>Patricia D., no Google</figcaption></figure><figure data-entra="sobe"><div class="st">★★★★★</div><blockquote>Eu estava passando em frente e senti um cheiro bem gostoso de churrasco. Como eu conheço o dono, mandei uma mensagem no WhatsApp e o mesmo me informou os valores dos pratos do dia.<br>Resolvi experimentar e achei muito gostosa a comida, o prato completo mais churrasco.<br>Custo benefício bom, a comida saborosa e temperada no ponto certo,  recomendo que experimentem!</blockquote><figcaption>César M., no Google</figcaption></figure></section>
+<section class="w"><span class="lbl">Monte o pedido</span><h2>Escolha e mande</h2>
+<form data-pedido="5524974057341" data-oi="Oi, Bistrô Vem que Tem! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="prato feito" checked>Prato feito</label><label><input type="checkbox" value="peixe empanado">Peixe empanado</label><label><input type="checkbox" value="farofa e couve">Farofa e couve</label><label><input type="checkbox" value="caldo">Caldo com pão</label><label><input type="checkbox" value="batata com calabresa">Batata com calabresa</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Bistrô Vem que Tem! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5524974057341" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="w" style="background:var(--bg2)"><span class="lbl">Dúvidas</span><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Escolha os pratos acima e envie pelo WhatsApp. A mensagem já vai pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores dos pratos do dia a gente passa na conversa do WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>Segunda a sábado, das 12h às 15h. Domingo, das 12h às 17h.</p></details>
+<details><summary>Onde fica?</summary><p>R. dos Irmãos, 40, Mirante de Serra, Resende (RJ).</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details></section>
+<section class="w hr"><span class="lbl">Horário e endereço</span><h2>Venha almoçar</h2><ul><li>Segunda a sábado<b>12h às 15h</b></li><li>Domingo<b>12h às 17h</b></li></ul><p style="margin-bottom:24px">R. dos Irmãos, 40, Mirante de Serra, Resende (RJ)<br>WhatsApp (24) 97405-7341</p><a data-btn class="bt" href="https://wa.me/5524974057341?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></section>
+<footer>Bistrô Vem que Tem · Resende, RJ · @bistrovemquetem</footer>
+<div id="fx"><a data-btn class="bt" href="https://wa.me/5524974057341?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener('scroll',function(){document.getElementById('fx').classList.toggle('on',scrollY>700)},{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
